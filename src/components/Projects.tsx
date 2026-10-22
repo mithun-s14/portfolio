@@ -30,7 +30,7 @@ const PROJECTS = [
     ],
     tags: ['Python', 'scikit-learn', 'Flask', 'pytest', 'GitHub Actions'],
     github: 'https://github.com/mithun-s14/prop_model',
-    live: 'https://huggingface.co/spaces/mithun14/prop-model',
+    live: 'https://prop-model.onrender.com/',
   },
   {
     index: '03',
