@@ -7,10 +7,12 @@ const PROJECTS = [
     index: '01',
     name: 'Fantasy Basketball Companion',
     year: '2026',
-    summary: 'An LLM fantasy basketball coach that answers start/sit and matchup questions from live NBA data, built solo end to end.',
+    summary: 'A fantasy sports companion built solo end to end: an LLM coach and live draft assistant for NBA, plus weekly kicker and D/ST streaming tools for NFL.',
     highlights: [
       'Designed and built solo an LLM coach that answers start/sit and matchup questions against live schedule and box-score data, driven by a custom tool-calling agent loop that streams progress and answers to the client over SSE',
       'Made the agent\'s routing engine swappable (deterministic rules, Gemini, or a hosted model) without a redeploy, and built a hand-labeled eval harness to choose between them: the rules engine won at 90% accuracy',
+      'Built a live snake-draft assistant that ranks players by z-score value across 9 categories, recomputes instantly when you punt a category, and estimates the odds each player is still on the board at your next pick',
+      'Added an NFL side with kicker, D/ST, and defensive coverage streaming tables, fed by live ESPN odds and a Python data pipeline that scheduled GitHub Actions jobs refresh into Supabase through the week',
       'Split the Next.js/Supabase monolith into a web tier and a separate inference service on GKE Autopilot, autoscaling inference independently so its cost scales apart from the frontend',
       'Backed by PostgreSQL and per-tool Redis caching, with Vitest and Playwright suites in GitHub Actions and a spend guard that keeps paid LLM calls off by default',
       'Built a remote MCP server that exposes the app\'s NFL streaming data (kicker ranks, D/ST matchups, coverage schemes) as 3 read-only, Zod-validated tools for Claude and ChatGPT, served statelessly over Streamable HTTP with a per-IP Redis rate limit',
