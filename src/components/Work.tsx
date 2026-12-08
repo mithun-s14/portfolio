@@ -28,7 +28,7 @@ const EXPERIENCES = [
     highlights: [
       'Shipped full-stack features across two legacy web applications that guide Ontario Ministry of Finance staff through tax appeal workflows: required steps, deadlines, and the parties to notify at each stage',
       'Added client-side validation and REST API integrations to those applications, standardizing how appeal data was entered and cutting downstream processing errors',
-      'Designed the relational schema and query layer behind an automated ETL pipeline that replaced a weekly manual appeals report with same-day delivery to Ministry of Finance analysts',
+      'Automated official correspondence for Ontario tax appeals, cutting drafting time 80% (~10 to ~2 min per letter) by generating each case\'s 1 to 5 .docx letters from completed workflow data written straight into the document XML, removing manual copy errors in names, file numbers, and deadlines',
       'Built a library of reusable, responsive front-end components in custom CSS from Figma specs, working with UI/UX designers from wireframe to production',
       'Built and documented the REST APIs behind the appeals applications, gated behind automated tests in CI/CD before merge',
       'Built a classifier on Power Automate\'s AI Builder that flagged AI-written job applications, placing 2nd of 30+ teams at an internal hackathon',
