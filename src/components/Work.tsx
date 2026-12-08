@@ -33,7 +33,7 @@ const EXPERIENCES = [
       'Built and documented the REST APIs behind the appeals applications, gated behind automated tests in CI/CD before merge',
       'Built a classifier on Power Automate\'s AI Builder that flagged AI-written job applications, placing 2nd of 30+ teams at an internal hackathon',
     ],
-    tags: ['JavaScript', 'HTML & CSS', 'SQL', 'Power BI', 'REST APIs', 'Azure DevOps'],
+    tags: ['JavaScript', 'HTML & CSS', 'SQL', 'Power BI', 'REST APIs', 'Power Automate', 'Azure Logic Apps', 'Azure DevOps'],
   },
 ];
 
